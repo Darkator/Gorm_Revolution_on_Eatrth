@@ -332,6 +332,34 @@
 					<UnitClassType>UNITCLASS_WW2END_INFANTRY</UnitClassType>
 					<UnitType>UNIT_COLDWAR_NAVYSEAL</UnitType>
 				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_BATTLESHIP</UnitClassType>
+					<UnitType>UNIT_USA_IOWA</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_ATTACK_SUBMARINE</UnitClassType>
+					<UnitType>UNIT_USA_OHIO</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_CRUISER</UnitClassType>
+					<UnitType>UNIT_USA_TICONDEROGA</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_LATE_CW_FRIGATE</UnitClassType>
+					<UnitType>UNIT_USA_OHP</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_LATE_ATTACK_SUBMARINE</UnitClassType>
+					<UnitType>UNIT_USA_LOSANGELES</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_EARLY_MISSILE_CRUISER</UnitClassType>
+					<UnitType>UNIT_USA_LEAHY</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_US_FRAM</UnitType>
+				</Unit>
 			</Units>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -1025,6 +1053,38 @@
 				<Unit>
 					<UnitClassType>UNITCLASS_LATECW_JET_BOMBER</UnitClassType>
 					<UnitType>UNIT_TU22</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_USSR_KASHIN</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_NUC_CARRIER</UnitClassType>
+					<UnitType>UNIT_USSR_KUZNEWTZOV</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_CW_CARRIER</UnitClassType>
+					<UnitType>UNIT_USSR_KIEV</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_TRANSPORT</UnitClassType>
+					<UnitType>UNIT_USSR_BDK1171</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_LATE_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_USSR_UDALOY</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_CRUISER</UnitClassType>
+					<UnitType>UNIT_USSR_KIROV</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_LATE_ATTACK_SUBMARINE</UnitClassType>
+					<UnitType>UNIT_USSR_AKULA</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_ATTACK_SUBMARINE</UnitClassType>
+					<UnitType>UNIT_USSR_TYPHOON</UnitType>
 				</Unit>
 			</Units>
 			<FreeUnitClasses>
@@ -2420,6 +2480,10 @@
 					<UnitClassType>UNITCLASS_CW_LATE_JET_CAS</UnitClassType>
 					<UnitType>UNIT_CASAC101</UnitType>
 				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_NUC_CARRIER</UnitClassType>
+					<UnitType>UNIT_SPAIN_PRINCE</UnitType>
+				</Unit>
 			</Units>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -2900,6 +2964,14 @@
 				<Unit>
 					<UnitClassType>UNITCLASS_MBT_TANKIIIGEN</UnitClassType>
 					<UnitType>UNIT_LEOPARD2A4</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_LATE_CW_FRIGATE</UnitClassType>
+					<UnitType>UNIT_GRE_HYDRA</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_US_FRAM</UnitType>
 				</Unit>
 			</Units>
 			<FreeUnitClasses>
@@ -4251,6 +4323,10 @@
 					<UnitClassType>UNITCLASS_LATECW_JET_BOMBER</UnitClassType>
 					<UnitType>UNIT_H6</UnitType>
 				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_NUC_CARRIER</UnitClassType>
+					<UnitType>UNIT_USSR_KUZNEWTZOV</UnitType>
+				</Unit>
 			</Units>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -5020,6 +5096,14 @@
 				<Unit>
 					<UnitClassType>UNITCLASS_AGUNSHIP</UnitClassType>
 					<UnitType>UNIT_AH1</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_US_FRAM</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_LATE_CW_FRIGATE</UnitClassType>
+					<UnitType>UNIT_USA_OHP</UnitType>
 				</Unit>
 			</Units>
 			<FreeUnitClasses>
@@ -6368,6 +6452,22 @@
 					<UnitClassType>UNITCLASS_CW_EARLY_ROCKET_SPA</UnitClassType>
 					<UnitType>UNIT_BM21GRAD</UnitType>
 				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_IV_BOMBERFIGHTER</UnitClassType>
+					<UnitType>UNIT_IAR99</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_CW_JETCAS</UnitClassType>
+					<UnitType>UNIT_L39</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_CW_LATE_JET_CV_CAS</UnitClassType>
+					<UnitType>UNIT_IAR93</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_USSR_KASHIN</UnitType>
+				</Unit>
 			</Units>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -6746,6 +6846,18 @@
 					<UnitClassType>UNITCLASS_CW_JETCAS</UnitClassType>
 					<UnitType>UNIT_G91</UnitType>
 				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_ITA_IMPAVIDO</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_LATE_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_ITA_DURAND</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_EARLY_MISSILE_CRUISER</UnitClassType>
+					<UnitType>UNIT_ITA_ANDERA</UnitType>
+				</Unit>
 			</Units>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -6865,6 +6977,7 @@
 			<DefaultPlayerColor>PLAYERCOLOR_WHITE</DefaultPlayerColor>
 			<ArtDefineTag>ART_DEF_CIVILIZATION_WW2_ENGLAND</ArtDefineTag>
 			<ArtStyleType>ARTSTYLE_EUROPEAN</ArtStyleType>
+			<UnitArtStyleType>UNIT_ARTSTYLE_UK</UnitArtStyleType>
 			<bPlayable>1</bPlayable>
 			<bAIPlayable>1</bAIPlayable>
 			<Cities>
@@ -7107,6 +7220,18 @@
 					<UnitClassType>UNITCLASS_ECWTD</UnitClassType>
 					<UnitType>UNIT_SWINGFIRE</UnitType>
 				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_NUCLEAR_ATTACK_SUBMARINE</UnitClassType>
+					<UnitType>UNIT_UK_OBERON</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_LATE_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_UK_TYPE82</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MISSILE_DESTROYER</UnitClassType>
+					<UnitType>UNIT_UK_COUNTY</UnitType>
+				</Unit>
 			</Units>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -7226,6 +7351,7 @@
 			<DefaultPlayerColor>PLAYERCOLOR_DARK_BLUE</DefaultPlayerColor>
 			<ArtDefineTag>ART_DEF_CIVILIZATION_WW2_FRANCE</ArtDefineTag>
 			<ArtStyleType>ARTSTYLE_EUROPEAN</ArtStyleType>
+			<UnitArtStyleType>UNIT_ARTSTYLE_FRANCE</UnitArtStyleType>
 			<bPlayable>1</bPlayable>
 			<bAIPlayable>1</bAIPlayable>
 			<Cities>
@@ -7443,6 +7569,14 @@
 				<Unit>
 					<UnitClassType>UNITCLASS_LATECW_JET_BOMBER</UnitClassType>
 					<UnitType>UNIT_MIRAGEIVP</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_EARLY_MISSILE_CRUISER</UnitClassType>
+					<UnitType>UNIT_FRA_COLBERT</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_NUC_CARRIER</UnitClassType>
+					<UnitType>UNIT_FRA_CDG</UnitType>
 				</Unit>
 			</Units>
 			<FreeUnitClasses>
@@ -7979,6 +8113,7 @@
 			<DefaultPlayerColor>PLAYERCOLOR_BLUE</DefaultPlayerColor>
 			<ArtDefineTag>ART_DEF_CIVILIZATION_IZRAEL</ArtDefineTag>
 			<ArtStyleType>ARTSTYLE_EUROPEAN</ArtStyleType>
+			<UnitArtStyleType>UNIT_ARTSTYLE_ISRAEL</UnitArtStyleType>
 			<bPlayable>1</bPlayable>
 			<bAIPlayable>1</bAIPlayable>
 			<Cities>

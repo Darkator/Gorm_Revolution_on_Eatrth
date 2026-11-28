@@ -14,14 +14,14 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>600</iFreeUnits>
+			<iUnitCostPercent>10</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
 			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
@@ -61,7 +61,7 @@
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
 			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
 			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
@@ -69,25 +69,10 @@
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
 				<GoodyType>GOODY_EXPERIENCE</GoodyType>
 				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_STRONG</GoodyType>
 			</Goodies>
 			<FreeTechs>
 				
@@ -102,14 +87,14 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>1000</iFreeUnits>
+			<iUnitCostPercent>10</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
 			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
@@ -149,7 +134,7 @@
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
 			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
 			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
@@ -157,25 +142,10 @@
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
 				<GoodyType>GOODY_EXPERIENCE</GoodyType>
 				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_STRONG</GoodyType>
 			</Goodies>
 			<FreeTechs>
 				
@@ -190,14 +160,14 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>1500</iFreeUnits>
+			<iUnitCostPercent>0</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
 			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
@@ -236,8 +206,8 @@
 			<iAICreatePercent>100</iAICreatePercent>
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
-			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
+			<iAIUnitCostPercent>0</iAIUnitCostPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
 			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
@@ -245,25 +215,10 @@
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_SETTLER</GoodyType>
-				<GoodyType>GOODY_SETTLER</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
-				<GoodyType>GOODY_WORKER</GoodyType>
-				<GoodyType>GOODY_WORKER</GoodyType>
 				<GoodyType>GOODY_EXPERIENCE</GoodyType>
 				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
 			</Goodies>
 			<FreeTechs>
 				
@@ -278,17 +233,17 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>2300</iFreeUnits>
+			<iUnitCostPercent>0</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
-			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
+			<iCivicUpkeepPercent>50</iCivicUpkeepPercent>
 			<iInflationPercent>0</iInflationPercent>
 			<iHealthBonus>3</iHealthBonus>
 			<iHappyBonus>5</iHappyBonus>
@@ -324,8 +279,8 @@
 			<iAICreatePercent>100</iAICreatePercent>
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
-			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
+			<iAIUnitCostPercent>0</iAIUnitCostPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
 			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
@@ -333,25 +288,9 @@
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
 				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_STRONG</GoodyType>
 			</Goodies>
 			<FreeTechs/>
 			<AIFreeTechs/>
@@ -364,17 +303,17 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>2300</iFreeUnits>
+			<iUnitCostPercent>0</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
-			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
+			<iCivicUpkeepPercent>50</iCivicUpkeepPercent>
 			<iInflationPercent>0</iInflationPercent>
 			<iHealthBonus>3</iHealthBonus>
 			<iHappyBonus>5</iHappyBonus>
@@ -410,8 +349,8 @@
 			<iAICreatePercent>100</iAICreatePercent>
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
-			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
+			<iAIUnitCostPercent>0</iAIUnitCostPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
 			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
@@ -419,25 +358,9 @@
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
 				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_STRONG</GoodyType>
 			</Goodies>
 			<FreeTechs/>
 			<AIFreeTechs/>
@@ -450,17 +373,17 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>2300</iFreeUnits>
+			<iUnitCostPercent>0</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
-			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
+			<iCivicUpkeepPercent>50</iCivicUpkeepPercent>
 			<iInflationPercent>0</iInflationPercent>
 			<iHealthBonus>3</iHealthBonus>
 			<iHappyBonus>5</iHappyBonus>
@@ -496,34 +419,17 @@
 			<iAICreatePercent>100</iAICreatePercent>
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
-			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
-			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
+			<iAIUnitCostPercent>0</iAIUnitCostPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
+			<iAIUnitUpgradePercent>50</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
 			<iAIPerEraModifier>0</iAIPerEraModifier>
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_STRONG</GoodyType>
 			</Goodies>
 			<FreeTechs/>
 			<AIFreeTechs>
@@ -538,17 +444,17 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>5000</iFreeUnits>
+			<iUnitCostPercent>15</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
-			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
+			<iCivicUpkeepPercent>0</iCivicUpkeepPercent>
 			<iInflationPercent>0</iInflationPercent>
 			<iHealthBonus>3</iHealthBonus>
 			<iHappyBonus>5</iHappyBonus>
@@ -584,34 +490,18 @@
 			<iAICreatePercent>100</iAICreatePercent>
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
-			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
-			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
+			<iAIUnitCostPercent>0</iAIUnitCostPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
+			<iAIUnitUpgradePercent>0</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
 			<iAIPerEraModifier>0</iAIPerEraModifier>
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
 				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_STRONG</GoodyType>
 			</Goodies>
 			<FreeTechs/>
 			<AIFreeTechs>
@@ -626,17 +516,17 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>5000</iFreeUnits>
+			<iUnitCostPercent>20</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
-			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
+			<iCivicUpkeepPercent>0</iCivicUpkeepPercent>
 			<iInflationPercent>0</iInflationPercent>
 			<iHealthBonus>3</iHealthBonus>
 			<iHappyBonus>5</iHappyBonus>
@@ -672,34 +562,17 @@
 			<iAICreatePercent>100</iAICreatePercent>
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
-			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
-			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
+			<iAIUnitCostPercent>0</iAIUnitCostPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
+			<iAIUnitUpgradePercent>0</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
 			<iAIPerEraModifier>0</iAIPerEraModifier>
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_STRONG</GoodyType>
 			</Goodies>
 			<FreeTechs/>
 			<AIFreeTechs>
@@ -714,17 +587,17 @@
 			<iAnimalAttackProb>100</iAnimalAttackProb>
 			<iStartingLocPercent>0</iStartingLocPercent>
 			<iAdvancedStartPointsMod>0</iAdvancedStartPointsMod>
-			<iGold>0</iGold>
-			<iFreeUnits>20</iFreeUnits>
-			<iUnitCostPercent>100</iUnitCostPercent>
+			<iGold>500</iGold>
+			<iFreeUnits>10000</iFreeUnits>
+			<iUnitCostPercent>25</iUnitCostPercent>
 			<iResearchPercent>100</iResearchPercent>
 			<iDistanceMaintenancePercent>20</iDistanceMaintenancePercent>
-			<iNumCitiesMaintenancePercent>20</iNumCitiesMaintenancePercent>
-			<iMaxNumCitiesMaintenance>4</iMaxNumCitiesMaintenance>
-			<iColonyMaintenancePercent>40</iColonyMaintenancePercent>
+			<iNumCitiesMaintenancePercent>10</iNumCitiesMaintenancePercent>
+			<iMaxNumCitiesMaintenance>6</iMaxNumCitiesMaintenance>
+			<iColonyMaintenancePercent>5</iColonyMaintenancePercent>
 			<iMaxColonyMaintenance>150</iMaxColonyMaintenance>
 			<iCorporationMaintenancePercent>0</iCorporationMaintenancePercent>
-			<iCivicUpkeepPercent>100</iCivicUpkeepPercent>
+			<iCivicUpkeepPercent>0</iCivicUpkeepPercent>
 			<iInflationPercent>0</iInflationPercent>
 			<iHealthBonus>3</iHealthBonus>
 			<iHappyBonus>5</iHappyBonus>
@@ -760,34 +633,17 @@
 			<iAICreatePercent>100</iAICreatePercent>
 			<iAIWorldCreatePercent>100</iAIWorldCreatePercent>
 			<iAICivicUpkeepPercent>100</iAICivicUpkeepPercent>
-			<iAIUnitCostPercent>100</iAIUnitCostPercent>
-			<iAIUnitSupplyPercent>10</iAIUnitSupplyPercent>
-			<iAIUnitUpgradePercent>100</iAIUnitUpgradePercent>
+			<iAIUnitCostPercent>0</iAIUnitCostPercent>
+			<iAIUnitSupplyPercent>0</iAIUnitSupplyPercent>
+			<iAIUnitUpgradePercent>0</iAIUnitUpgradePercent>
 			<iAIInflationPercent>0</iAIInflationPercent>
 			<iAIWarWearinessPercent>100</iAIWarWearinessPercent>
 			<iAIPerEraModifier>0</iAIPerEraModifier>
 			<iAIAdvancedStartPercent>100</iAIAdvancedStartPercent>
 			<Goodies>
 				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_HIGH_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
-				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_LOW_GOLD</GoodyType>
 				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_MAP</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_WARRIOR</GoodyType>
-				<GoodyType>GOODY_SCOUT</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_EXPERIENCE</GoodyType>
-				<GoodyType>GOODY_HEALING</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_TECH</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_WEAK</GoodyType>
-				<GoodyType>GOODY_BARBARIANS_STRONG</GoodyType>
 			</Goodies>
 			<FreeTechs/>
 			<AIFreeTechs>

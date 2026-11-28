@@ -841,7 +841,21 @@
 				<Unit>
 					<Type>UNIT_EARLY_COLDWAR_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>12</iQuantity>
+					<iQuantity>17</iQuantity>
+					<bCapital>0</bCapital>
+					<iPlotX>68</iPlotX>
+					<iPlotY>28</iPlotY>
+					<sName>NONE</sName>
+					<iLevel>1</iLevel>
+					<iExperience>0</iExperience>
+					<Promotion>PROMOTION_COMBAT1</Promotion>
+					<iImmobile>0</iImmobile>
+					<iDamage>0</iDamage>
+				</Unit>
+				<Unit>
+					<Type>UNIT_AT_INFANTRY</Type>
+					<LeaderUnit>NONE</LeaderUnit>
+					<iQuantity>4</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>68</iPlotX>
 					<iPlotY>28</iPlotY>
@@ -855,7 +869,21 @@
 				<Unit>
 					<Type>UNIT_EARLY_COLDWAR_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>12</iQuantity>
+					<iQuantity>17</iQuantity>
+					<bCapital>0</bCapital>
+					<iPlotX>69</iPlotX>
+					<iPlotY>29</iPlotY>
+					<sName>NONE</sName>
+					<iLevel>1</iLevel>
+					<iExperience>0</iExperience>
+					<Promotion>PROMOTION_COMBAT1</Promotion>
+					<iImmobile>0</iImmobile>
+					<iDamage>0</iDamage>
+				</Unit>
+				<Unit>
+					<Type>UNIT_AT_INFANTRY</Type>
+					<LeaderUnit>NONE</LeaderUnit>
+					<iQuantity>4</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>69</iPlotX>
 					<iPlotY>29</iPlotY>
@@ -869,7 +897,21 @@
 				<Unit>
 					<Type>UNIT_EARLY_COLDWAR_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>8</iQuantity>
+					<iQuantity>15</iQuantity>
+					<bCapital>0</bCapital>
+					<iPlotX>69</iPlotX>
+					<iPlotY>21</iPlotY>
+					<sName>NONE</sName>
+					<iLevel>1</iLevel>
+					<iExperience>0</iExperience>
+					<Promotion>PROMOTION_COMBAT1</Promotion>
+					<iImmobile>0</iImmobile>
+					<iDamage>0</iDamage>
+				</Unit>
+				<Unit>
+					<Type>UNIT_AT_INFANTRY</Type>
+					<LeaderUnit>NONE</LeaderUnit>
+					<iQuantity>2</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>69</iPlotX>
 					<iPlotY>21</iPlotY>
@@ -883,7 +925,21 @@
 				<Unit>
 					<Type>UNIT_EARLY_COLDWAR_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>8</iQuantity>
+					<iQuantity>15</iQuantity>
+					<bCapital>0</bCapital>
+					<iPlotX>68</iPlotX>
+					<iPlotY>25</iPlotY>
+					<sName>NONE</sName>
+					<iLevel>1</iLevel>
+					<iExperience>0</iExperience>
+					<Promotion>PROMOTION_COMBAT1</Promotion>
+					<iImmobile>0</iImmobile>
+					<iDamage>0</iDamage>
+				</Unit>
+				<Unit>
+					<Type>UNIT_AT_INFANTRY</Type>
+					<LeaderUnit>NONE</LeaderUnit>
+					<iQuantity>2</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>68</iPlotX>
 					<iPlotY>25</iPlotY>
@@ -897,7 +953,21 @@
 				<Unit>
 					<Type>UNIT_EARLY_COLDWAR_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>8</iQuantity>
+					<iQuantity>15</iQuantity>
+					<bCapital>0</bCapital>
+					<iPlotX>66</iPlotX>
+					<iPlotY>22</iPlotY>
+					<sName>NONE</sName>
+					<iLevel>1</iLevel>
+					<iExperience>0</iExperience>
+					<Promotion>PROMOTION_COMBAT1</Promotion>
+					<iImmobile>0</iImmobile>
+					<iDamage>0</iDamage>
+				</Unit>
+				<Unit>
+					<Type>UNIT_AT_INFANTRY</Type>
+					<LeaderUnit>NONE</LeaderUnit>
+					<iQuantity>2</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>66</iPlotX>
 					<iPlotY>22</iPlotY>
@@ -911,7 +981,21 @@
 				<Unit>
 					<Type>UNIT_EARLY_COLDWAR_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>8</iQuantity>
+					<iQuantity>15</iQuantity>
+					<bCapital>0</bCapital>
+					<iPlotX>65</iPlotX>
+					<iPlotY>25</iPlotY>
+					<sName>NONE</sName>
+					<iLevel>1</iLevel>
+					<iExperience>0</iExperience>
+					<Promotion>PROMOTION_COMBAT1</Promotion>
+					<iImmobile>0</iImmobile>
+					<iDamage>0</iDamage>
+				</Unit>
+				<Unit>
+					<Type>UNIT_AT_INFANTRY</Type>
+					<LeaderUnit>NONE</LeaderUnit>
+					<iQuantity>2</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>65</iPlotX>
 					<iPlotY>25</iPlotY>
@@ -925,7 +1009,7 @@
 				<Unit>
 					<Type>UNIT_EARLY_COLDWAR_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>8</iQuantity>
+					<iQuantity>15</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>70</iPlotX>
 					<iPlotY>27</iPlotY>
@@ -939,7 +1023,7 @@
 				<Unit>
 					<Type>UNIT_EARLY_COLDWAR_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>8</iQuantity>
+					<iQuantity>15</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>71</iPlotX>
 					<iPlotY>23</iPlotY>

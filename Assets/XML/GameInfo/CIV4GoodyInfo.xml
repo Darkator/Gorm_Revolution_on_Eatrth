@@ -10,9 +10,9 @@
 			<Type>GOODY_LOW_GOLD</Type>
 			<Description>TXT_KEY_GOODY_GOLD</Description>
 			<Sound>AS2D_GOODY_GOLD</Sound>
-			<iGold>20</iGold>
-			<iGoldRand1>21</iGoldRand1>
-			<iGoldRand2>21</iGoldRand2>
+			<iGold>250</iGold>
+			<iGoldRand1>0</iGoldRand1>
+			<iGoldRand2>0</iGoldRand2>
 			<iMapOffset>0</iMapOffset>
 			<iMapRange>0</iMapRange>
 			<iMapProb>0</iMapProb>
@@ -30,9 +30,9 @@
 			<Type>GOODY_HIGH_GOLD</Type>
 			<Description>TXT_KEY_GOODY_GOLD</Description>
 			<Sound>AS2D_GOODY_GOLD</Sound>
-			<iGold>20</iGold>
-			<iGoldRand1>51</iGoldRand1>
-			<iGoldRand2>51</iGoldRand2>
+			<iGold>500</iGold>
+			<iGoldRand1>0</iGoldRand1>
+			<iGoldRand2>0</iGoldRand2>
 			<iMapOffset>0</iMapOffset>
 			<iMapRange>0</iMapRange>
 			<iMapProb>0</iMapProb>
@@ -220,7 +220,7 @@
 			<iHealing>0</iHealing>
 			<iDamagePrereq>0</iDamagePrereq>
 			<bTech>0</bTech>
-			<bBad>1</bBad>
+			<bBad>0</bBad>
 			<UnitClass>NONE</UnitClass>
 			<BarbarianClass>NONE</BarbarianClass>
 			<iBarbarianUnitProb>20</iBarbarianUnitProb>
@@ -240,7 +240,7 @@
 			<iHealing>0</iHealing>
 			<iDamagePrereq>0</iDamagePrereq>
 			<bTech>0</bTech>
-			<bBad>1</bBad>
+			<bBad>0</bBad>
 			<UnitClass>NONE</UnitClass>
 			<BarbarianClass>NONE</BarbarianClass>
 			<iBarbarianUnitProb>40</iBarbarianUnitProb>
