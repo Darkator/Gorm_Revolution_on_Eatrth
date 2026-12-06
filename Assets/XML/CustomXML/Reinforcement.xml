@@ -85,10 +85,24 @@
 				<Unit>
 					<Type>UNIT_INFANTRY</Type>
 					<LeaderUnit>NONE</LeaderUnit>
-					<iQuantity>5</iQuantity>
+					<iQuantity>13</iQuantity>
 					<bCapital>0</bCapital>
 					<iPlotX>104</iPlotX>
 					<iPlotY>51</iPlotY>
+					<sName>NONE</sName>
+					<iLevel>1</iLevel>
+					<iExperience>0</iExperience>
+					<Promotion>PROMOTION_COMBAT1</Promotion>
+					<iImmobile>0</iImmobile>
+					<iDamage>0</iDamage>
+				</Unit>
+				<Unit>
+					<Type>UNIT_INFANTRY</Type>
+					<LeaderUnit>NONE</LeaderUnit>
+					<iQuantity>3</iQuantity>
+					<bCapital>0</bCapital>
+					<iPlotX>103</iPlotX>
+					<iPlotY>52</iPlotY>
 					<sName>NONE</sName>
 					<iLevel>1</iLevel>
 					<iExperience>0</iExperience>

@@ -81,7 +81,10 @@
 				<City>TXT_KEY_CITY_NAME_LE_BAM</City>
 			</Cities>
 			<Buildings>
-				
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
 			</Buildings>
 			<Units>
 				<Unit>
@@ -524,7 +527,16 @@
 				<City>TXT_KEY_CITY_NAME_WW2_GERMANY39</City>
 				<City>TXT_KEY_CITY_NAME_WW2_GERMANY40</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_PART_WORSHOP</BuildingClassType>
+					<BuildingType>BUILDING_EU_PART_WORSHOP</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_I_FIGHTER</UnitClassType>
@@ -828,7 +840,20 @@
 				<City>TXT_KEY_CITY_NAME_SUZDAL</City>
 				<City>TXT_KEY_CITY_NAME_MAGNITOGORSK</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_FACTORY</BuildingClassType>
+					<BuildingType>BUILDING_COM_FACTORY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_ADVANCED_TANK_MANUFACTURE</BuildingClassType>
+					<BuildingType>BUILDING_ADVANCED_COM_TANK_MANUFACTURE</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_EAST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_ECWSPH</UnitClassType>
@@ -1960,7 +1985,20 @@
 			<Cities>
 				<City>Addis Ababa</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_FACTORY</BuildingClassType>
+					<BuildingType>BUILDING_COM_FACTORY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_ADVANCED_TANK_MANUFACTURE</BuildingClassType>
+					<BuildingType>BUILDING_ADVANCED_COM_TANK_MANUFACTURE</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_EAST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units/>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -2342,7 +2380,16 @@
 				<City>TXT_KEY_CITY_NAME_WW2_IBERIA39</City>
 				<City>TXT_KEY_CITY_NAME_WW2_IBERIA40</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_PART_WORSHOP</BuildingClassType>
+					<BuildingType>BUILDING_EU_PART_WORSHOP</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_I_FIGHTER</UnitClassType>
@@ -2855,6 +2902,14 @@
 					<BuildingClassType>BUILDINGCLASS_FUEL_RAFINERY</BuildingClassType>
 					<BuildingType>BUILDING_SYNTHETHIC_RAFINERY</BuildingType>
 				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_PART_WORSHOP</BuildingClassType>
+					<BuildingType>BUILDING_EU_PART_WORSHOP</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
 			</Buildings>
 			<Units>
 				<Unit>
@@ -3093,7 +3148,12 @@
 			<Cities>
 				<City>TXT_KEY_CITY_NAME_WW2_AUSTRALIA1</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units/>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -3210,7 +3270,16 @@
 			<Cities>
 				<City>TXT_KEY_CITY_NAME_WW2_AUSTRALIA1</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_FACTORY</BuildingClassType>
+					<BuildingType>BUILDING_COM_FACTORY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_ADVANCED_TANK_MANUFACTURE</BuildingClassType>
+					<BuildingType>BUILDING_ADVANCED_COM_TANK_MANUFACTURE</BuildingType>
+				</Building>
+			</Buildings>
 			<Units/>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -3339,7 +3408,20 @@
 			<Cities>
 				<City>Luanda</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_FACTORY</BuildingClassType>
+					<BuildingType>BUILDING_COM_FACTORY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_ADVANCED_TANK_MANUFACTURE</BuildingClassType>
+					<BuildingType>BUILDING_ADVANCED_COM_TANK_MANUFACTURE</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_EAST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units/>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -3884,6 +3966,18 @@
 					<BuildingClassType>BUILDINGCLASS_FUEL_RAFINERY</BuildingClassType>
 					<BuildingType>BUILDING_SYNTHETHIC_RAFINERY</BuildingType>
 				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_FACTORY</BuildingClassType>
+					<BuildingType>BUILDING_COM_FACTORY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_ADVANCED_TANK_MANUFACTURE</BuildingClassType>
+					<BuildingType>BUILDING_ADVANCED_COM_TANK_MANUFACTURE</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_EAST_REAPIR_CENTER</BuildingType>
+				</Building>
 			</Buildings>
 			<Units>
 				<Unit>
@@ -4165,7 +4259,20 @@
 				<City>TXT_KEY_CITY_NAME_WW2_CHINA39</City>
 				<City>TXT_KEY_CITY_NAME_WW2_CHINA40</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_FACTORY</BuildingClassType>
+					<BuildingType>BUILDING_COM_FACTORY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_ADVANCED_TANK_MANUFACTURE</BuildingClassType>
+					<BuildingType>BUILDING_ADVANCED_COM_TANK_MANUFACTURE</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_EAST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_I_FIGHTER</UnitClassType>
@@ -4310,6 +4417,10 @@
 				<Unit>
 					<UnitClassType>UNITCLASS_TANK_DESTROYER</UnitClassType>
 					<UnitType>UNIT_SU85</UnitType>
+				</Unit>
+				<Unit>
+					<UnitClassType>UNITCLASS_MBT_TANK</UnitClassType>
+					<UnitType>UNIT_T55</UnitType>
 				</Unit>
 				<Unit>
 					<UnitClassType>UNITCLASS_LATECWAPC</UnitClassType>
@@ -4971,7 +5082,16 @@
 				<City>TXT_KEY_CITY_NAME_WW2_TURKEY39</City>
 				<City>TXT_KEY_CITY_NAME_WW2_TURKEY40</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_PART_WORSHOP</BuildingClassType>
+					<BuildingType>BUILDING_EU_PART_WORSHOP</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_I_FIGHTER</UnitClassType>
@@ -5428,6 +5548,10 @@
 					<BuildingClassType>BUILDINGCLASS_COAL_MANUFACTURE</BuildingClassType>
 					<BuildingType>BUILDING_JAPAN_MANUFACTURE</BuildingType>
 				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
 			</Buildings>
 			<Units>
 				<Unit>
@@ -5725,7 +5849,16 @@
 				<City>TXT_KEY_CITY_NAME_WW2_SCANDINAVIA39</City>
 				<City>TXT_KEY_CITY_NAME_WW2_SCANDINAVIA40</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_PART_WORSHOP</BuildingClassType>
+					<BuildingType>BUILDING_EU_PART_WORSHOP</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units/>
 			<FreeUnitClasses>
 				<FreeUnitClass>
@@ -6286,7 +6419,20 @@
 				<City>TXT_KEY_CITY_NAME_SUZDAL</City>
 				<City>TXT_KEY_CITY_NAME_MAGNITOGORSK</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_FACTORY</BuildingClassType>
+					<BuildingType>BUILDING_COM_FACTORY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_ADVANCED_TANK_MANUFACTURE</BuildingClassType>
+					<BuildingType>BUILDING_ADVANCED_COM_TANK_MANUFACTURE</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_EAST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_ECWSPH</UnitClassType>
@@ -6720,7 +6866,16 @@
 				<City>TXT_KEY_CITY_NAME_WW2_ITALY39</City>
 				<City>TXT_KEY_CITY_NAME_WW2_ITALY40</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_PART_WORSHOP</BuildingClassType>
+					<BuildingType>BUILDING_EU_PART_WORSHOP</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_I_FIGHTER</UnitClassType>
@@ -7022,7 +7177,16 @@
 				<City>TXT_KEY_CITY_NAME_WW2_ENGLAND39</City>
 				<City>TXT_KEY_CITY_NAME_WW2_ENGLAND40</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_PART_WORSHOP</BuildingClassType>
+					<BuildingType>BUILDING_EU_PART_WORSHOP</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_LATECW_JET_BOMBER</UnitClassType>
@@ -7396,7 +7560,16 @@
 				<City>TXT_KEY_CITY_NAME_WW2_FRANCE39</City>
 				<City>TXT_KEY_CITY_NAME_WW2_FRANCE40</City>
 			</Cities>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_PART_WORSHOP</BuildingClassType>
+					<BuildingType>BUILDING_EU_PART_WORSHOP</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
+			</Buildings>
 			<Units>
 				<Unit>
 					<UnitClassType>UNITCLASS_ECWSPH</UnitClassType>
@@ -7706,6 +7879,18 @@
 				<Building>
 					<BuildingClassType>BUILDINGCLASS_FUEL_RAFINERY</BuildingClassType>
 					<BuildingType>BUILDING_SYNTHETHIC_RAFINERY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_FACTORY</BuildingClassType>
+					<BuildingType>BUILDING_COM_FACTORY</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_ADVANCED_TANK_MANUFACTURE</BuildingClassType>
+					<BuildingType>BUILDING_ADVANCED_COM_TANK_MANUFACTURE</BuildingType>
+				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_EAST_REAPIR_CENTER</BuildingType>
 				</Building>
 			</Buildings>
 			<Units/>

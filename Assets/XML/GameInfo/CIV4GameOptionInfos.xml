@@ -213,8 +213,8 @@
 			<Type>GAMEOPTION_DCM_STACK_ATTACK</Type>
 			<Description>TXT_KEY_GAMEOPTION_DCM_STACK_ATTACK</Description>
 			<Help>TXT_KEY_GAMEOPTION_DCM_STACK_ATTACK_HELP</Help>
-			<bDefault>1</bDefault>
-			<bVisible>1</bVisible>
+			<bDefault>0</bDefault>
+			<bVisible>0</bVisible>
 		</GameOptionInfo>
 		<GameOptionInfo>
 			<Type>GAMEOPTION_DCM_ATTACK_SUPPORT</Type>
