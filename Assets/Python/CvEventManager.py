@@ -85,7 +85,8 @@ class CvEventManager:
 		self.__LOG_ENDGOLDENAGE = 0
 		self.__LOG_WARPEACE = 0
 		self.__LOG_PUSH_MISSION = 0
-		
+		self.dictTeamMembers = {}
+
 		## EVENTLIST
 		self.EventHandlerMap = {
 			'mouseEvent'			: self.onMouseEvent,
@@ -721,6 +722,25 @@ class CvEventManager:
 	def onBeginPlayerTurn(self, argsList):
 		'Called at the beginning of a players turn'
 		iGameTurn, iPlayer = argsList
+#################### GORM Events ##################
+		if not hasattr(self, 'dictPlayerTeamSize'):
+			self.dictPlayerTeamSize = {}
+
+		pPlayer = gc.getPlayer(iPlayer)
+		iTeam = pPlayer.getTeam()
+		pTeam = gc.getTeam(iTeam)
+		iNumMembers = pTeam.getNumMembers()
+		iOldMembers = self.dictPlayerTeamSize.get(iPlayer, iNumMembers)
+
+		if iNumMembers > iOldMembers:
+			for iLoopTech in range(gc.getNumTechInfos()):
+				if not pTeam.isHasTech(iLoopTech):
+					iRate = pPlayer.calculateResearchRate(iLoopTech)
+					if pTeam.getResearchProgress(iLoopTech) > iRate:
+						pTeam.setResearchProgress(iLoopTech, iRate, iPlayer)
+
+		self.dictPlayerTeamSize[iPlayer] = iNumMembers
+#################### GORM Events ##################
 
 	def onEndPlayerTurn(self, argsList):
 		'Called at the end of a players turn'

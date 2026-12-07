@@ -9997,7 +9997,7 @@
 				</PowerYieldModifiers>
 				<CommerceChanges>
 					<iCommerce>0</iCommerce>
-					<iCommerce>0</iCommerce>
+					<iCommerce>40</iCommerce>
 					<iCommerce>0</iCommerce>
 					<iCommerce>0</iCommerce>
 				</CommerceChanges>
@@ -10235,7 +10235,7 @@
 				</PowerYieldModifiers>
 				<CommerceChanges>
 					<iCommerce>0</iCommerce>
-					<iCommerce>0</iCommerce>
+					<iCommerce>80</iCommerce>
 					<iCommerce>0</iCommerce>
 					<iCommerce>0</iCommerce>
 				</CommerceChanges>
@@ -10243,7 +10243,7 @@
 				<CommerceChangeDoubleTimes/>
 				<CommerceModifiers>
 					<iCommerce>20</iCommerce>
-					<iCommerce>10</iCommerce>
+					<iCommerce>70</iCommerce>
 					<iCommerce>0</iCommerce>
 				</CommerceModifiers>
 				<GlobalCommerceModifiers/>
