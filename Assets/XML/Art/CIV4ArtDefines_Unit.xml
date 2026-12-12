@@ -19233,9 +19233,9 @@
 			<fInterfaceScale>0.7</fInterfaceScale>
 			<bActAsLand>0</bActAsLand>
 			<bActAsAir>0</bActAsAir>
-			<NIF>Art/Units/0navies/countyclass/counyclass.nif</NIF>
+			<NIF>Art/Units/0navies/durand/Durand.nif</NIF>
 			<KFM>Art/Units/Missile_Cruiser/Missile_Cruiser.kfm</KFM>
-			<SHADERNIF>Art/Units/0navies/countyclass/counyclass.nif</SHADERNIF>
+			<SHADERNIF>Art/Units/0navies/durand/Durand.nif</SHADERNIF>
 			<ShadowDef>
 				<ShadowNIF>Art/Units/01_UnitShadows/BattleshipShadow.nif</ShadowNIF>
 				<ShadowAttachNode>BIP Pelvis</ShadowAttachNode>
