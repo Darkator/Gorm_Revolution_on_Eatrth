@@ -21457,7 +21457,11 @@
 			<DomainMods>
 				<DomainMod>
 					<DomainType>DOMAIN_SEA</DomainType>
-					<iDomainMod>-50</iDomainMod>
+					<iDomainMod>-75</iDomainMod>
+				</DomainMod>
+				<DomainMod>
+					<DomainType>DOMAIN_LAND</DomainType>
+					<iDomainMod>-25</iDomainMod>
 				</DomainMod>
 			</DomainMods>
 			<BonusProductionModifiers/>
@@ -24376,7 +24380,10 @@
 				</GreatPeople>
 			</GreatPeoples>
 			<Buildings>
-				
+				<Building>
+					<BuildingType>BUILDING_NATIONAL_PARK</BuildingType>
+					<bBuilding>1</bBuilding>
+				</Building>
 			</Buildings>
 			<ForceBuildings/>
 			<HolyCity>NONE</HolyCity>
@@ -24591,7 +24598,12 @@
 					<bGreatPeople>1</bGreatPeople>
 				</GreatPeople>
 			</GreatPeoples>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingType>BUILDING_BROADWAY</BuildingType>
+					<bBuilding>1</bBuilding>
+				</Building>
+			</Buildings>
 			<ForceBuildings/>
 			<HolyCity>NONE</HolyCity>
 			<ReligionType>NONE</ReligionType>
@@ -24810,7 +24822,12 @@
 					<bGreatPeople>1</bGreatPeople>
 				</GreatPeople>
 			</GreatPeoples>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingType>BUILDING_ACADEMY</BuildingType>
+					<bBuilding>1</bBuilding>
+				</Building>
+			</Buildings>
 			<ForceBuildings/>
 			<HolyCity>NONE</HolyCity>
 			<ReligionType>NONE</ReligionType>
@@ -25449,7 +25466,12 @@
 					<bGreatPeople>1</bGreatPeople>
 				</GreatPeople>
 			</GreatPeoples>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingType>BUILDING_MILITARY_ACADEMY</BuildingType>
+					<bBuilding>1</bBuilding>
+				</Building>
+			</Buildings>
 			<ForceBuildings/>
 			<HolyCity>NONE</HolyCity>
 			<ReligionType>NONE</ReligionType>
@@ -25671,7 +25693,12 @@
 					<bGreatPeople>1</bGreatPeople>
 				</GreatPeople>
 			</GreatPeoples>
-			<Buildings/>
+			<Buildings>
+				<Building>
+					<BuildingType>BUILDING_NATIONAL_SECURITY</BuildingType>
+					<bBuilding>1</bBuilding>
+				</Building>
+			</Buildings>
 			<ForceBuildings/>
 			<HolyCity>NONE</HolyCity>
 			<ReligionType>NONE</ReligionType>
@@ -25710,7 +25737,7 @@
 			<iBaseTrade>0</iBaseTrade>
 			<iTradeMultiplier>0</iTradeMultiplier>
 			<iGreatWorkCulture>0</iGreatWorkCulture>
-			<iEspionagePoints>3000</iEspionagePoints>
+			<iEspionagePoints>0</iEspionagePoints>
 			<TerrainImpassables/>
 			<FeatureImpassables/>
 			<TerrainPassableTechs/>
@@ -29572,7 +29599,11 @@
 			<DomainMods>
 				<DomainMod>
 					<DomainType>DOMAIN_SEA</DomainType>
-					<iDomainMod>-50</iDomainMod>
+					<iDomainMod>-75</iDomainMod>
+				</DomainMod>
+				<DomainMod>
+					<DomainType>DOMAIN_LAND</DomainType>
+					<iDomainMod>-25</iDomainMod>
 				</DomainMod>
 			</DomainMods>
 			<BonusProductionModifiers/>
@@ -40289,7 +40320,11 @@
 			<DomainMods>
 				<DomainMod>
 					<DomainType>DOMAIN_SEA</DomainType>
-					<iDomainMod>-50</iDomainMod>
+					<iDomainMod>-75</iDomainMod>
+				</DomainMod>
+				<DomainMod>
+					<DomainType>DOMAIN_LAND</DomainType>
+					<iDomainMod>-25</iDomainMod>
 				</DomainMod>
 			</DomainMods>
 			<BonusProductionModifiers/>
@@ -50304,7 +50339,11 @@
 			<DomainMods>
 				<DomainMod>
 					<DomainType>DOMAIN_SEA</DomainType>
-					<iDomainMod>-50</iDomainMod>
+					<iDomainMod>-75</iDomainMod>
+				</DomainMod>
+				<DomainMod>
+					<DomainType>DOMAIN_LAND</DomainType>
+					<iDomainMod>-25</iDomainMod>
 				</DomainMod>
 			</DomainMods>
 			<BonusProductionModifiers/>

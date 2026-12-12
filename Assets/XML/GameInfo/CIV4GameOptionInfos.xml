@@ -171,8 +171,8 @@
 			<Type>GAMEOPTION_NO_ESPIONAGE</Type>
 			<Description>TXT_KEY_GAME_OPTION_NO_ESPIONAGE</Description>
 			<Help>TXT_KEY_GAME_OPTION_NO_ESPIONAGE_HELP</Help>
-			<bDefault>0</bDefault>
-			<bVisible>1</bVisible>
+			<bDefault>1</bDefault>
+			<bVisible>0</bVisible>
 		</GameOptionInfo>
 		<GameOptionInfo>
 			<Type>GAMEOPTION_DCM_AIRBOMBING</Type>
@@ -181,28 +181,28 @@
 			<bDefault>1</bDefault>
 			<bVisible>1</bVisible>
 		</GameOptionInfo>
-				<GameOptionInfo>
+		<GameOptionInfo>
 			<Type>GAMEOPTION_DCM_RANGE_BOMBARD</Type>
 			<Description>TXT_KEY_GAMEOPTION_DCM_RANGE_BOMBARD</Description>
 			<Help>TXT_KEY_GAMEOPTION_DCM_RANGE_BOMBARD_HELP</Help>
 			<bDefault>1</bDefault>
 			<bVisible>1</bVisible>
 		</GameOptionInfo>
-				<GameOptionInfo>
+		<GameOptionInfo>
 			<Type>GAMEOPTION_DCM_FENGAGE</Type>
 			<Description>TXT_KEY_GAMEOPTION_DCM_FENGAGE</Description>
 			<Help>TXT_KEY_GAMEOPTION_DCM_FENGAGE_HELP</Help>
 			<bDefault>1</bDefault>
 			<bVisible>1</bVisible>
 		</GameOptionInfo>
-				<GameOptionInfo>
+		<GameOptionInfo>
 			<Type>GAMEOPTION_DCM_OPP_FIRE</Type>
 			<Description>TXT_KEY_GAMEOPTION_DCM_OPP_FIRE</Description>
 			<Help>TXT_KEY_GAMEOPTION_DCM_OPP_FIRE_HELP</Help>
 			<bDefault>1</bDefault>
 			<bVisible>1</bVisible>
 		</GameOptionInfo>
-				<GameOptionInfo>
+		<GameOptionInfo>
 			<Type>GAMEOPTION_DCM_ACTIVE_DEFENSE</Type>
 			<Description>TXT_KEY_GAMEOPTION_DCM_ACTIVE_DEFENSE</Description>
 			<Help>TXT_KEY_GAMEOPTION_DCM_ACTIVE_DEFENSE_HELP</Help>

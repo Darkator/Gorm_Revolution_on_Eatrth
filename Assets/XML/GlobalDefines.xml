@@ -747,11 +747,11 @@
 	</Define>
 	<Define>
 		<DefineName>TECH_COST_TOTAL_KNOWN_TEAM_MODIFIER</DefineName>
-		<iDefineIntVal>2</iDefineIntVal>
+		<iDefineIntVal>0</iDefineIntVal>
 	</Define>
 	<Define>
 		<DefineName>TECH_COST_KNOWN_PREREQ_MODIFIER</DefineName>
-		<iDefineIntVal>20</iDefineIntVal>
+		<iDefineIntVal>0</iDefineIntVal>
 	</Define>
 	<Define>
 		<DefineName>PEACE_TREATY_LENGTH</DefineName>
@@ -1669,7 +1669,7 @@
 	<Define>
 <!-- RevolutionDCM variable - higher values increase ranged bombard inaccuracy making city attack/defense harder against the AI. 100 is equal to previous releases -->
 		<DefineName>DCM_RB_CITY_INACCURACY</DefineName>
-		<iDefineIntVal>200</iDefineIntVal>
+		<iDefineIntVal>100</iDefineIntVal>
 	</Define>
 	<Define>
 <!-- RevolutionDCM variable - higher values increase ranged bombard chance to inflict city defense bombard damage over city defender collateral damage. -->

@@ -8310,6 +8310,10 @@
 					<BuildingClassType>BUILDINGCLASS_FUEL_RAFINERY</BuildingClassType>
 					<BuildingType>BUILDING_SYNTHETHIC_RAFINERY</BuildingType>
 				</Building>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_REAPIR_CENTER</BuildingClassType>
+					<BuildingType>BUILDING_WEST_REAPIR_CENTER</BuildingType>
+				</Building>
 			</Buildings>
 			<Units>
 				<Unit>
